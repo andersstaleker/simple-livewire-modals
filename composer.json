@@ -1,0 +1,23 @@
+{
+    "name": "andersstaleker/simple-livewire-modals",
+    "description": "Simple modals for Livewire",
+    "type": "library",
+    "require": {
+        "php": "^8.3",
+        "illuminate/support": "^13.0",
+        "livewire/livewire": "^4.0"
+    },
+    "license": "MIT",
+    "autoload": {
+        "psr-4": {
+            "Andersstaleker\\SimpleLivewireModals\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Awayn",
+            "email": "anders@staleker.se"
+        }
+    ],
+    "minimum-stability": "stable"
+}
