@@ -1,23 +1,32 @@
 {
     "name": "andersstaleker/simple-livewire-modals",
-    "description": "Simple modals for Livewire",
+    "description": "Simple, accessible Tailwind modals for Livewire, built on the native dialog element.",
     "type": "library",
-    "require": {
-        "php": "^8.3",
-        "illuminate/support": "^13.0",
-        "livewire/livewire": "^4.0"
-    },
+    "keywords": ["laravel", "livewire", "modal", "dialog", "tailwind"],
     "license": "MIT",
-    "autoload": {
-        "psr-4": {
-            "Andersstaleker\\SimpleLivewireModals\\": "src/"
-        }
-    },
     "authors": [
         {
             "name": "Awayn",
             "email": "anders@staleker.se"
         }
     ],
+    "require": {
+        "php": "^8.3",
+        "illuminate/support": "^12.0|^13.0",
+        "illuminate/view": "^12.0|^13.0",
+        "livewire/livewire": "^4.0"
+    },
+    "autoload": {
+        "psr-4": {
+            "Andersstaleker\\SimpleLivewireModals\\": "src/"
+        }
+    },
+    "extra": {
+        "laravel": {
+            "providers": [
+                "Andersstaleker\\SimpleLivewireModals\\SimpleLivewireModalServiceProvider"
+            ]
+        }
+    },
     "minimum-stability": "stable"
 }
