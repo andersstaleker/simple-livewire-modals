@@ -5,8 +5,7 @@ namespace Andersstaleker\SimpleLivewireModals;
 use Livewire\Component;
 
 /**
- * Base for Livewire components mounted inside <x-awayn-livewire-modal>.
- * The events bubble from the component's root element to its own dialog frame.
+ * Base for Livewire components rendered with <x-simple-livewire-modals::dialog> as the root.
  */
 abstract class SimpleLivewireModal extends Component
 {

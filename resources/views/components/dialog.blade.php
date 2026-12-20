@@ -1,6 +1,10 @@
-@php($titleId = 'slm-modal-title-'.\Illuminate\Support\Str::uuid())
+@props(['title'])
 
+@php($titleId = 'slm-modal-title-'.$this->getId())
+
+{{-- Preserve the native open state while Livewire updates the dialog contents. --}}
 <dialog
+    wire:ignore.self
     aria-labelledby="{{ $titleId }}"
     x-data="{
         pointerStartedOutside: false,
@@ -34,5 +38,5 @@
         </form>
     </div>
 
-    @livewire($component)
+    {{ $slot }}
 </dialog>
